@@ -5,7 +5,8 @@ import {BrickBreaker} from '../../pages/BrickBreaker';
 import {CherryBlossom} from '../../pages/CherryBlossom';
 import {Clock} from '../../pages/Clock';
 import {SkyLantern} from '../../pages/SkyLantern';
-import {BrickWallIcon, CherryBlossomIcon, SkyLanterIcon} from '../icons';
+import {Tetris} from '../../pages/Tetris';
+import {BrickWallIcon, CherryBlossomIcon, SkyLanterIcon, TetrisIcon} from '../icons';
 
 export const routes: {path: string; element: JSX.Element; icon: JSX.Element}[] = (
 	[
@@ -13,6 +14,7 @@ export const routes: {path: string; element: JSX.Element; icon: JSX.Element}[] =
 		['cherry-blossom', <CherryBlossom />, CherryBlossomIcon],
 		['brick-breaker', <BrickBreaker />, BrickWallIcon],
 		['sky-lantern', <SkyLantern />, SkyLanterIcon],
+		['tetris', <Tetris />, TetrisIcon],
 	] as [string, JSX.Element, typeof SvgIcon][]
 ).map(([path, element, Icon]) => ({
 	path,
